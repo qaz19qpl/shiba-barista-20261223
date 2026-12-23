@@ -1,7 +1,8 @@
 # Shiba Barista — Latte Art Sprint
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/c/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f)
-[![make.fun](https://make.fun/badge.svg)](https://make.fun)
+[![make.fun](https://make.fun/badge/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f.svg)](https://make.fun/c/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f)
+[![rank](https://make.fun/badge/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f/qaz19qpl/shiba-barista-20261223/rank.svg)](https://make.fun/c/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f)
+[![reward](https://make.fun/badge/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f/qaz19qpl/shiba-barista-20261223/reward.svg)](https://make.fun/c/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f)
 [![GitHub](https://img.shields.io/badge/GitHub-qaz19qpl-181717?logo=github)](https://github.com/qaz19qpl)
 
 One original picture of a focused Shiba Inu barista — apron, bow tie, tongue
